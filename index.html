@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ram's Arcade</title>
+    <style>
+        body {
+            background-color: #121212; /* Dark arcade-style background */
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+
+        /* This makes "Ram's Arcade" look like cursive neon */
+        .cursive-title {
+            font-family: 'Brush Script MT', 'Lucida Handwriting', cursive;
+            font-size: 3.5rem;
+            color: #ff007f; /* Neon pink */
+            text-shadow: 0 0 10px #ff007f, 0 0 20px #ff007f;
+            margin-bottom: 5px;
+        }
+
+        .status {
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        /* Your classic blinking effect */
+        .blink {
+            animation: blinker 1.5s linear infinite;
+            color: #ff3333; /* Red for closed */
+            text-shadow: 0 0 5px #ff3333;
+        }
+
+        @keyframes blinker {
+            50% { opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cursive-title">Ram's Arcade</div>
+    <p class="status blink">STATUS: CLOSED</p>
+
+</body>
+</html>
