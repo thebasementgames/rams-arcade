@@ -1,103 +1,3 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ram's Arcade</title>
-    <style>
-        body {
-            background-color: #121212; /* Dark arcade-style background */
-            color: #ffffff;
-            font-family: 'Courier New', Courier, monospace; /* Retro arcade font */
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            margin: 0;
-            padding: 20px;
-            text-align: center;
-            box-sizing: border-box;
-        }
-
-        /* Neon cursive title */
-        .cursive-title {
-            font-family: 'Brush Script MT', 'Lucida Handwriting', cursive;
-            font-size: 3.5rem;
-            color: #ff007f; /* Neon pink */
-            text-shadow: 0 0 10px #ff007f, 0 0 20px #ff007f;
-            margin-bottom: 5px;
-        }
-
-        .status {
-            font-size: 1.5rem;
-            font-weight: bold;
-            letter-spacing: 2px;
-            margin-bottom: 40px;
-        }
-
-        /* Blinking closed sign */
-        .blink {
-            animation: blinker 1.5s linear infinite;
-            color: #ff3333; /* Red for closed */
-            text-shadow: 0 0 5px #ff3333;
-        }
-
-        @keyframes blinker {
-            50% { opacity: 0; }
-        }
-
-        /* Leaderboard Container */
-        .leaderboard-container {
-            border: 4px double #39ff14; /* Neon green border */
-            padding: 20px;
-            background-color: #000000;
-            box-shadow: 0 0 15px #39ff14;
-            max-width: 400px;
-            width: 100%;
-            border-radius: 10px;
-        }
-
-        .leaderboard-title {
-            color: #39ff14; /* Neon green */
-            font-size: 1.8rem;
-            text-shadow: 0 0 5px #39ff14;
-            margin-top: 0;
-            margin-bottom: 20px;
-            letter-spacing: 3px;
-        }
-
-        /* Leaderboard Table styling */
-        table {
-            width: 100%;
-            border-collapse: collapse;
-        }
-
-        th, td {
-            padding: 10px;
-            text-align: left;
-            font-size: 1.2rem;
-        }
-
-        th {
-            color: #00ffff; /* Neon cyan headers */
-            text-shadow: 0 0 5px #00ffff;
-            border-bottom: 2px solid #00ffff;
-        }
-
-        /* Custom colors for top players */
-        .rank-1 { color: #ffd700; } /* Gold for 1st */
-        .rank-2 { color: #c0c0c0; } /* Silver for 2nd */
-        .rank-3 { color: #cd7f32; } /* Bronze for 3rd */
-    </style>
-</head>
-<body>
-
-    <div class="cursive-title">Ram's Arcade</div>
-    <p class="status blink">STATUS: CLOSED</p>
-
-    <div class="leaderboard-container">
-        <h2 class="leaderboard-title">HIGH SCORES</h2>
         <table>
             <thead>
                 <tr>
@@ -109,13 +9,13 @@
             <tbody>
                 <tr class="rank-1">
                     <td>1ST</td>
-                    <td>RAM</td>
+                    <td>IPPY</td>
                     <td>999,990</td>
                 </tr>
                 <tr class="rank-2">
                     <td>2ND</td>
-                    <td>AAA</td>
-                    <td>850,200</td>
+                    <td>RAM</td>
+                    <td>950,200</td>
                 </tr>
                 <tr class="rank-3">
                     <td>3RD</td>
@@ -134,7 +34,3 @@
                 </tr>
             </tbody>
         </table>
-    </div>
-
-</body>
-</html>
